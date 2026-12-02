@@ -28,9 +28,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-09-28T00:00:00Z"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/zh/blog/zero-lock-graph-engine
 ---
 
 # 在 Go 里造一个 LangGraph：一个零锁图引擎的设计与实证

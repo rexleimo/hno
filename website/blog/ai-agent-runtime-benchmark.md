@@ -30,9 +30,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-08-05T00:00:00Z"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/blog/ai-agent-runtime-benchmark
 ---
 
 # AI Agent Framework Benchmarks: Why Runtime Overhead Matters More Than Model Latency

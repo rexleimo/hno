@@ -1,12 +1,27 @@
 import { defineConfig } from 'vitepress'
 
+const siteUrl = 'https://hno.rexai.top/'
+
+function canonicalRoute(route) {
+  // Existing blog canonicals are extensionless; documentation URLs keep .html.
+  return route.replace(/^(\/?(?:zh\/)?blog\/.+)\.html$/, '$1')
+}
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "HNO",
   description: "Multi-agent system framework built with Go",
   base: '/',
   ignoreDeadLinks: false,
-  sitemap: { hostname: 'https://hno.rexai.top/' },
+  sitemap: {
+    hostname: siteUrl,
+    transformItems: (items) => items.map((item) => ({ ...item, url: canonicalRoute(item.url) })),
+  },
+  transformPageData(pageData) {
+    const route = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '.html')
+    const head = (pageData.frontmatter.head ?? []).filter(([tag, attrs]) => tag !== 'link' || attrs.rel !== 'canonical')
+    pageData.frontmatter.head = [...head, ['link', { rel: 'canonical', href: new URL(canonicalRoute(route), siteUrl).href }]]
+  },
 
   head: [
     ['link', { rel: 'icon', type: 'image/png', href: '/brand/hno-favicon.png' }],

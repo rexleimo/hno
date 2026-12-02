@@ -28,9 +28,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-09-28T00:00:00Z"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/zh/blog/node-option-variadic-design
 ---
 
 # 节点策略四合一：Retry/Timeout/Cache/Trace 的一次 variadic 设计

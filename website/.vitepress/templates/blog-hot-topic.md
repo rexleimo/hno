@@ -18,9 +18,6 @@ head:
   - - meta
     - property: og:type
       content: article
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/blog/[slug]
 ---
 
 # [Topic]: [Original engineering question]

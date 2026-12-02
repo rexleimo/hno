@@ -27,9 +27,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-08-06T00:00:00Z"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/blog/sandboxed-file-io
 ---
 
 # Agent File Tools Need Root-Bound Sandboxes, Not Path Prefix Checks

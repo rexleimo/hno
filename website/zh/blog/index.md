@@ -11,9 +11,6 @@ head:
   - - meta
     - property: og:description
       content: "面向 Go 原生 AI Agent 系统的原创工程文章、性能报告和热点技术分析。"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/zh/blog/
 ---
 
 # HNO 博客

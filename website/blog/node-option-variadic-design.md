@@ -28,9 +28,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-09-28T00:00:00Z"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/blog/node-option-variadic-design
 ---
 
 # Four Node Policies, One Variadic Seam: A NodeOption Design Story

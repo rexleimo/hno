@@ -13,6 +13,8 @@ tags:
   - agent workflows
 ---
 
+# Human-in-the-Loop for Graphs: Interrupt, Persist, Resume — Across Processes
+
 Every agent framework promises "pause for human approval." Most implement it
 as a callback that blocks a goroutine, or a half-finished result the caller
 has to know how to interpret. Both approaches fall apart the moment the

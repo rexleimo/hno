@@ -30,9 +30,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-08-05T00:00:00Z"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/zh/blog/ai-agent-runtime-benchmark
 ---
 
 # AI Agent 框架性能怎么测：为什么运行时开销比模型延迟更重要

@@ -11,9 +11,6 @@ head:
   - - meta
     - property: og:description
       content: "Original engineering notes, benchmark reports, and timely analysis for Go-native AI agent systems."
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/blog/
 ---
 
 # HNO Blog

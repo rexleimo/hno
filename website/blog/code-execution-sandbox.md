@@ -28,9 +28,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-08-11T00:00:00Z"
-  - - link
-    - rel: canonical
-    - href: https://hno.agno.dev/blog/code-execution-sandbox
 ---
 
 # Disposable Code Sandboxes: Running LLM-Generated Code Without Fear

@@ -5,7 +5,7 @@
   "scripts": {
     "docs:dev": "vitepress dev website",
     "docs:feed": "node scripts/generate-blog-rss.mjs",
-    "docs:build": "node scripts/generate-blog-rss.mjs && vitepress build website",
+    "docs:build": "node scripts/generate-blog-rss.mjs && vitepress build website && node scripts/check-docs-seo.mjs",
     "docs:preview": "vitepress preview website"
   },
   "devDependencies": {

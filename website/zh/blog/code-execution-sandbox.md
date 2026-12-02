@@ -28,9 +28,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-08-11T00:00:00Z"
-  - - link
-    - rel: canonical
-    - href: https://hno.agno.dev/zh/blog/code-execution-sandbox
 ---
 
 # 一次性代码沙盒:无惧运行 LLM 生成的代码

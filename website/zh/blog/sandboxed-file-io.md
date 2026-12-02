@@ -27,9 +27,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-08-06T00:00:00Z"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/zh/blog/sandboxed-file-io
 ---
 
 # Agent 文件工具不能只靠路径前缀：HNO 如何用根句柄做沙盒

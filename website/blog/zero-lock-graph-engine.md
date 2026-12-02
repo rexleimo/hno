@@ -28,9 +28,6 @@ head:
   - - meta
     - property: article:published_time
       content: "2026-09-28T00:00:00Z"
-  - - link
-    - rel: canonical
-      href: https://hno.rexai.top/blog/zero-lock-graph-engine
 ---
 
 # Building a LangGraph in Go: The Design and Evidence Behind a Zero-Lock Graph Engine
